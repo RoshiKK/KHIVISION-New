@@ -1,0 +1,107 @@
+# ==========================================
+# ENV FILES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# FIREBASE SECRETS
+# ==========================================
+firebase-service-account.json
+backend/services/firebase-service-account.json
+google-services.json
+GoogleService-Info.plist
+
+# ==========================================
+# NODE.JS
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ==========================================
+# REACT / VITE
+# ==========================================
+Web-App/dist/
+Web-App/.env
+Web-App/.env.local
+Web-App/.vercel
+.vercel
+
+# ==========================================
+# FLUTTER
+# ==========================================
+Mobile-App/.dart_tool/
+Mobile-App/.flutter-plugins
+Mobile-App/.flutter-plugins-dependencies
+Mobile-App/.packages
+Mobile-App/build/
+Mobile-App/.idea/
+Mobile-App/.vscode/
+
+# Android
+Mobile-App/android/.gradle/
+Mobile-App/android/local.properties
+Mobile-App/android/key.properties
+
+# iOS
+Mobile-App/ios/Pods/
+Mobile-App/ios/.symlinks/
+Mobile-App/ios/Flutter/Flutter.framework
+Mobile-App/ios/Flutter/App.framework
+
+# ==========================================
+# PYTHON AI MODEL
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# ==========================================
+# AI MODEL WEIGHTS (OPTIONAL)
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+
+# ==========================================
+# LOG FILES
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# OS FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# IDE FILES
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+
+# ==========================================
+# CACHE
+# ==========================================
+.cache/
+.temp/
+tmp/
+
+# ==========================================
+# UPLOADS
+# ==========================================
+uploads/
